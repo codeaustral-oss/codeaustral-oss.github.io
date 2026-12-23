@@ -8,6 +8,7 @@
       name="description"
       content="CodeAustral OSS publishes useful developer tools, Three.js visual labs, and maintainer-friendly open-source contribution resources."
     />
+    <link rel="canonical" href="https://codeaustral-oss.github.io/" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -43,6 +44,49 @@
           />
           <figcaption>Open datasets, creative coding tools, CLI utilities, and maintainer-friendly workflows.</figcaption>
         </figure>
+      </section>
+
+      <section
+        id="catalog-search-section"
+        class="catalog-toolbar"
+        aria-label="Search tools, datasets, and repositories"
+        hidden
+      >
+        <form id="catalog-search-form" class="search-form" role="search">
+          <div class="search-label-row">
+            <label class="search-label" for="catalog-search">
+              Find a tool, dataset, or repository
+            </label>
+            <span id="catalog-search-hint" class="search-hint">
+              Press <kbd>/</kbd> to focus, <kbd>Esc</kbd> to clear
+            </span>
+          </div>
+          <div class="search-controls">
+            <input
+              id="catalog-search"
+              class="search-input"
+              type="search"
+              name="q"
+              autocomplete="off"
+              spellcheck="false"
+              placeholder="Search by task — e.g. wire gauge, seating capacity, crop margin, contrast"
+              aria-describedby="catalog-search-hint catalog-search-status"
+            />
+            <button id="catalog-search-clear" class="button search-clear" type="button" hidden>
+              Clear
+            </button>
+          </div>
+          <p id="catalog-search-status" class="search-status" role="status" aria-live="polite">
+            Showing all 35 items (15 tools, 8 datasets, 12 repositories).
+          </p>
+        </form>
+        <div id="catalog-search-empty" class="search-empty" hidden>
+          <p id="catalog-search-empty-title" class="search-empty-title"></p>
+          <p class="search-empty-hint">
+            Try a shorter task term such as “wire gauge”, “menu”, “contrast”, or “bento”.
+          </p>
+          <button id="catalog-search-reset" class="button" type="button">Reset search</button>
+        </div>
       </section>
 
       <section id="tools" class="section">
@@ -265,5 +309,6 @@
       <a href="https://github.com/codeaustral-oss">GitHub</a>
       <a href="mailto:hello@codeaustral.com">hello@codeaustral.com</a>
     </footer>
+    <script src="search.js" defer></script>
   </body>
 </html>
