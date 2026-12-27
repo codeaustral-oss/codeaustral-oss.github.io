@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "foodphoto": {
+      "url": "https://foodphoto.ai/mcp",
+      "type": "http"
+    },
+    "roomrenovation": {
+      "url": "https://roomrenovation.ai/mcp/chatgpt",
+      "type": "http"
+    },
+    "wobistro": {
+      "url": "https://wobistro.com/mcp/chatgpt",
+      "type": "http"
+    },
+    "aulasdeia": {
+      "url": "https://aulasdeia.com/mcp",
+      "type": "http"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+[mcp_servers.foodphoto]
+url = "https://foodphoto.ai/mcp"
+
+[mcp_servers.roomrenovation]
+url = "https://roomrenovation.ai/mcp/chatgpt"
+
+[mcp_servers.wobistro]
+url = "https://wobistro.com/mcp/chatgpt"
+
+[mcp_servers.aulasdeia]
+url = "https://aulasdeia.com/mcp"
