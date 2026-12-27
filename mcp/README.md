@@ -9,6 +9,10 @@ Use a client that supports remote MCP over Streamable HTTP. Add one URL from the
 | [Wobistro](https://wobistro.com/mcp/start) | `https://wobistro.com/mcp/chatgpt` | None | Find two pizzeria layouts and estimate seating in 90 m² of dining space. |
 | [AulasDeIA](https://aulasdeia.com/mcp/start) | `https://aulasdeia.com/mcp` | None | Busque cursos de automação para iniciantes e compare as ementas. |
 
+## AulasDeIA no ChatGPT
+
+[Abra o AulasDeIA Course Finder no ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ac8fd4140388191b40b741e17b828c7) e selecione **Conectar**. Experimente perguntar “Quais cursos de IA para iniciantes ensinam automação? Compare duas ementas e inclua os links oficiais.” O plugin consulta o catálogo público. Aulas privadas e o progresso do aluno ficam fora da consulta.
+
 ## Choose a client
 
 - **Cursor** users can merge the entries they want from [mcp.json](mcp.json) into their project’s `.cursor/mcp.json`.
