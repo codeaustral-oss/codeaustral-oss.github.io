@@ -8,6 +8,7 @@ Use a client that supports remote MCP over Streamable HTTP. Add one URL from the
 | [RoomRenovation](https://roomrenovation.ai/mcp/start) | `https://roomrenovation.ai/mcp/chatgpt` | None | Compare the floor area and amenities of Mercer Residences and Soho Courtyard Lofts. |
 | [Wobistro](https://wobistro.com/mcp/start) | `https://wobistro.com/mcp/chatgpt` | None | Find two pizzeria layouts and estimate seating in 90 m² of dining space. |
 | [AulasDeIA](https://aulasdeia.com/mcp/start) | `https://aulasdeia.com/mcp` | None | Busque cursos de automação para iniciantes e compare as ementas. |
+| [CallTurbo](https://callturbo.com/phone-tools/connect) | `https://callturbo.com/phone-tools/mcp` | None | Compare shift coverage with appointment waitlist calls and show an example script for each. |
 
 ## AulasDeIA no ChatGPT
 

@@ -9,3 +9,6 @@ url = "https://wobistro.com/mcp/chatgpt"
 
 [mcp_servers.aulasdeia]
 url = "https://aulasdeia.com/mcp"
+
+[mcp_servers.callturbo]
+url = "https://callturbo.com/phone-tools/mcp"
