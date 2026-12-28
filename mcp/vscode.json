@@ -19,6 +19,10 @@
     "callturbo": {
       "url": "https://callturbo.com/phone-tools/mcp",
       "type": "http"
+    },
+    "callturbo-scripts": {
+      "url": "https://callturbo.com/phone-tools/scripts-mcp",
+      "type": "http"
     }
   }
 }

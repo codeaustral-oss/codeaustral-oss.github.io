@@ -12,3 +12,6 @@ url = "https://aulasdeia.com/mcp"
 
 [mcp_servers.callturbo]
 url = "https://callturbo.com/phone-tools/mcp"
+
+[mcp_servers.callturbo-scripts]
+url = "https://callturbo.com/phone-tools/scripts-mcp"

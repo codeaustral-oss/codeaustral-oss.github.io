@@ -9,6 +9,7 @@ Use a client that supports remote MCP over Streamable HTTP. Add one URL from the
 | [Wobistro](https://wobistro.com/mcp/start) | `https://wobistro.com/mcp/chatgpt` | None | Find two pizzeria layouts and estimate seating in 90 m² of dining space. |
 | [AulasDeIA](https://aulasdeia.com/mcp/start) | `https://aulasdeia.com/mcp` | None | Busque cursos de automação para iniciantes e compare as ementas. |
 | [CallTurbo](https://callturbo.com/phone-tools/connect) | `https://callturbo.com/phone-tools/mcp` | None | Compare shift coverage with appointment waitlist calls and show an example script for each. |
+| [CallTurbo Scripts](https://callturbo.com/phone-tools/scripts) | `https://callturbo.com/phone-tools/scripts-mcp` | None | Draft a wedding guestbook greeting, then estimate how long it takes to read aloud. |
 
 ## AulasDeIA no ChatGPT
 
