@@ -1,3 +1,4 @@
+import json
 import http.server
 import threading
 import unittest
@@ -62,12 +63,20 @@ class CatalogSearchRegressionTest(unittest.TestCase):
                 "https://codeaustral-oss.github.io/",
             )
 
-            self.assertEqual(page.locator(".repo-card:visible").count(), 36)
+            self.assertEqual(page.locator(".repo-card:visible").count(), 38)
+            for section, count in [("tools", 16), ("datasets", 10), ("work", 12)]:
+                self.assertEqual(page.locator(f"#{section} .repo-card:visible").count(), count)
+            data = json.loads(page.locator('script[type="application/ld+json"]').text_content())
+            org, catalog = data["@graph"]
+            self.assertEqual(catalog["publisher"]["@id"], org["@id"])
+            self.assertEqual(org["url"], "https://codeaustral.com/")
+            self.assertEqual(catalog["url"], canonical_el.get_attribute("href"))
+            self.assertIn("https://github.com/codeaustral-oss", org["sameAs"])
             search_input = page.locator("#catalog-search")
             self.assertTrue(search_input.is_visible())
             self.assertEqual(
                 page.locator("#catalog-search-status").inner_text().strip(),
-                "Showing all 36 items (15 tools, 9 datasets, 12 repositories).",
+                "Showing all 38 items (16 tools, 10 datasets, 12 repositories).",
             )
             self.assertEqual(console_errors, [])
             self.assertEqual(page_errors, [])
@@ -105,11 +114,11 @@ class CatalogSearchRegressionTest(unittest.TestCase):
                 "https://codeaustral-oss.github.io/electrical-load-calc/",
             )
 
-            # Escape inside the search box clears the filter and restores all 36 items.
+            # Escape inside the search box clears the filter and restores all 38 items.
             page.keyboard.press("/")
             page.keyboard.press("Escape")
             self.assertEqual(page.locator("#catalog-search").input_value(), "")
-            self.assertEqual(page.locator(".repo-card:visible").count(), 36)
+            self.assertEqual(page.locator(".repo-card:visible").count(), 38)
             self.assertTrue(page.locator("#datasets").is_visible())
             self.assertTrue(page.locator("#work").is_visible())
             self.assertEqual(console_errors, [])
@@ -174,7 +183,7 @@ class CatalogSearchRegressionTest(unittest.TestCase):
             page.locator("#catalog-search-reset").click()
             self.assertEqual(search_input.input_value(), "")
             self.assertEqual(page.evaluate("document.activeElement.id"), "catalog-search")
-            self.assertEqual(page.locator(".repo-card:visible").count(), 36)
+            self.assertEqual(page.locator(".repo-card:visible").count(), 38)
             self.assertFalse(page.locator("#catalog-search-empty").is_visible())
             self.assertFalse(page.locator("#catalog-search-clear").is_visible())
             self.assertEqual(console_errors, [])
@@ -208,7 +217,7 @@ class CatalogSearchRegressionTest(unittest.TestCase):
             self.assertGreaterEqual(clear_height, 44)
 
             page.locator("#catalog-search-clear").click()
-            self.assertEqual(page.locator(".repo-card:visible").count(), 36)
+            self.assertEqual(page.locator(".repo-card:visible").count(), 38)
             self.assertEqual(console_errors, [])
             self.assertEqual(page_errors, [])
         finally:
@@ -222,7 +231,7 @@ class CatalogSearchRegressionTest(unittest.TestCase):
         page = context.new_page()
         try:
             page.goto(self.base_url, wait_until="domcontentloaded")
-            self.assertEqual(page.locator(".repo-card:visible").count(), 36)
+            self.assertEqual(page.locator(".repo-card:visible").count(), 38)
             # Search toolbar stays hidden when JS is disabled.
             self.assertFalse(page.locator("#catalog-search-form").is_visible())
         finally:
